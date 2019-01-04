@@ -1,11 +1,20 @@
-# Welcome to the Fusy wiki!
-## A webserial library manager
-***
+# Welcome to Fusy, a webserial library manager (hopefully)!
 
 This project will try to implement custom APIs to [royalroad.com](https://www.royalroad.com/), [japtem](http://japtem.com/fanfic.php), [fanfiction.net](https://www.fanfiction.net/), [wattpad](https://www.wattpad.com/) and other webserials and fanfiction websites.
 
 The goal would be to centralise all those sources, add the ability to download the fictions offline and manage them in a library.
-
+***
 ### Table of content
-* [Room](https://developer.android.com/training/data-storage/room/)  database architecture
-* Dependency injection with [dagger2](https://google.github.io/dagger/)  
+* [Dagger2 components](https://github.com/CamilleBC/fusy/wiki/Dagger-2-components)
+* [Database architecture](https://github.com/CamilleBC/fusy/wiki/Database-architecture)  
+***
+### Updates:
+ - [2019/01/03](https://github.com/CamilleBC/fusy/commit/c4dd7b8d9de759f08e64db58bba386e260d225bd):
+	 - using deferred coroutines with retrofit (thanks, [Jake Wharton](https://github.com/JakeWharton/retrofit2-kotlin-coroutines-adapter)) for the fiction host (RoyalRoad.com) calls. 
+	 - creating the beginning of a [Room](https://developer.android.com/training/data-storage/room/) architecture for the fiction db/repository.
+	 - creating the beginning of a [dagger2](https://google.github.io/dagger/) dependency injection architecture for the fiction db/repository.
+	 - add a HardwareStatusManager that uses the global App context to retrive the network and battery status. TODO: implement a broadcast listener to get the [ACTION_BATTERY_LOW](https://developer.android.com/reference/android/content/Intent.html#ACTION_BATTERY_LOW) intent broadcast.
+ - __2018/12/05__:
+	 - add a diagram to explain the FictionComponent architecture. 
+ - [2018/12/03](https://github.com/CamilleBC/fusy/commit/76173f3b7ca6f2c4dd43769217421a798013fa5f):
+	 - using [Glide](https://bumptech.github.io/glide/) to manage image loadings.
