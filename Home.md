@@ -7,8 +7,19 @@ The goal would be to centralise all those sources, add the ability to download t
 ### Table of content
 * [Dagger2 components](https://github.com/CamilleBC/fusy/wiki/Dagger-2-components)
 * [Database architecture](https://github.com/CamilleBC/fusy/wiki/Database-architecture)  
+* [Searchable activity](https://github.com/CamilleBC/fusy/wiki/Searchable-activity)
 ***
 ### Updates:
+ - [2019/01/08](https://github.com/CamilleBC/fusy/commit/2801439f1cc4943a4607df2d5cf5b927e0b6a982)
+     - Added icons and banners to the login page, as well as managing different providers for the login.
+     - Added a searchable activity that only displays favourites for now.
+ - [2019/01/07](https://github.com/CamilleBC/fusy/commit/7a01a4514dca8e7182c997e50a596521e563ee44)
+     - The repository now saves the data to the Db and retrieves it if the host in unavailable
+     - Login is managed in a separate activity
+     - TODO:
+          - configure a second host on login
+          - add an Error manager to Retrofit to avoid crashes on “host unavailable”
+          - save and manage royal road fiction chapters
  - [2019/01/03](https://github.com/CamilleBC/fusy/commit/c4dd7b8d9de759f08e64db58bba386e260d225bd):
 	 - using deferred coroutines with retrofit (thanks, [Jake Wharton](https://github.com/JakeWharton/retrofit2-kotlin-coroutines-adapter)) for the fiction host (RoyalRoad.com) calls. 
 	 - creating the beginning of a [Room](https://developer.android.com/training/data-storage/room/) architecture for the fiction db/repository.
